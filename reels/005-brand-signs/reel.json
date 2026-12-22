@@ -1,0 +1,45 @@
+{
+  "id": "005-brand-signs",
+  "title": "3 signs your brand is costing you customers",
+  "kind": "tip",
+  "series": "BRANDING TIPS",
+  "accent": "sky",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "BRANDING TIP",
+      "headline": [[["3 signs", "coral"]], [["your brand is", "white"]], [["costing you work", "white"]]],
+      "visual": "alert",
+      "lines": ["Three signs your brand is quietly costing you customers."]
+    },
+    {
+      "type": "point", "num": 1, "label": "SIGN 1",
+      "title": "Your logo changes everywhere",
+      "problem": "Your van, website and Instagram all look different.",
+      "fix": "Pick one version and use it everywhere.",
+      "lines": [{"show": "One. Your logo looks different on your van, your website, and your Instagram.", "tone": "coral"}, {"show": "The fix? Pick one version, and use it everywhere.", "tone": "mint"}]
+    },
+    {
+      "type": "point", "num": 2, "label": "SIGN 2",
+      "title": "Nobody can tell what you do",
+      "problem": "A name and a logo, but no clue what you sell.",
+      "fix": "Add a plain line under your name, like 'Plumbing in Penrith'.",
+      "lines": [{"show": "Two. People can't tell what you do at a glance.", "tone": "coral"}, {"show": "The fix? Add a plain line under your name, like plumbing in Penrith.", "tone": "mint"}]
+    },
+    {
+      "type": "point", "num": 3, "label": "SIGN 3",
+      "title": "Your colours change every post",
+      "problem": "Every post looks like a different business.",
+      "fix": "Choose two or three colours and stick to them.",
+      "lines": [{"show": "Three. Your colours change every time you post.", "tone": "coral"}, {"show": "The fix? Choose two or three colours, and stick to them.", "tone": "mint"}]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "tagline": "Brand packs  ·  Websites  ·  Copy",
+      "lines": [
+        {"show": "Want all three sorted? Book a free call at nmcreatives.com.", "say": "Want all three sorted? Book a free call at N M Creatives dot com."}
+      ]
+    }
+  ]
+}

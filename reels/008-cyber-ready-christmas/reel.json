@@ -1,0 +1,36 @@
+{
+  "id": "008-cyber-ready-christmas",
+  "title": "4 cyber checks before you close for Christmas",
+  "kind": "tech",
+  "series": "TECH UPDATE",
+  "accent": "mint",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "BEFORE THE BREAK",
+      "headline": [[["4 cyber checks", "mint"]], [["before you close", "white"]], [["for Christmas", "white"]]],
+      "visual": "shield",
+      "lines": ["Closing for Christmas? Australia's cyber agency says do these four things first."]
+    },
+    {
+      "type": "checklist",
+      "label": "ASD'S ADVICE",
+      "items": ["Confirm who's calling", "Switch off what you don't need", "Install updates now", "Back up, one copy offline"],
+      "foot": "Source: ASD, cyber.gov.au",
+      "lines": [
+        "Confirm who's calling, before you install anything they ask for.",
+        "Switch off internet access for systems you don't need over the break.",
+        "Install your software updates now.",
+        "And back up your files, with one copy kept offline."
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "followAt": 0,
+      "lines": [
+        {"show": "Follow NM Creatives for more tech news that matters to small business.", "say": "Follow N M Creatives for more tech news that matters to small business."}
+      ]
+    }
+  ]
+}

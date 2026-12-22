@@ -1,0 +1,23 @@
+{
+  "name": "reels",
+  "version": "1.0.0",
+  "description": "NM Creatives Instagram reels and the engine that builds them",
+  "scripts": {
+    "build": "engine/build.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/natemallett5-hub/reels.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/natemallett5-hub/reels/issues"
+  },
+  "homepage": "https://github.com/natemallett5-hub/reels#readme",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1"
+  },
+  "type": "module"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "001-homepage-checklist",
+  "title": "5 things your homepage needs",
+  "kind": "tip",
+  "series": "WEBSITE TIPS",
+  "accent": "sky",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "WEBSITE TIP",
+      "headline": [[["5 THINGS", "sky"]], [["your homepage", "white"]], [["needs", "white"]]],
+      "sub": "People decide in seconds whether to stay or leave.",
+      "lines": ["Your homepage has a few seconds to win someone over. Here are five things it needs."]
+    },
+    {
+      "type": "checklist",
+      "label": "THE CHECKLIST",
+      "items": ["What you do, and where", "One clear button", "A tap-to-call number", "Real reviews up top", "Fast on a phone"],
+      "lines": [
+        "One. Say what you do, and where, in one line.",
+        "Two. One clear button, like book a call.",
+        "Three. A phone number people can tap to call.",
+        "Four. Real reviews, near the top.",
+        "Five. It loads fast on a phone."
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "followAt": 1,
+      "lines": [
+        {"show": "Missing any? Book a free call at nmcreatives.com.", "say": "Missing any? Book a free call at N M Creatives dot com."},
+        "And follow for more website tips."
+      ]
+    }
+  ]
+}

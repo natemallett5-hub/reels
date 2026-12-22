@@ -1,0 +1,42 @@
+{
+  "id": "004-website-myths",
+  "title": "2 website myths costing you customers",
+  "kind": "tip",
+  "series": "MYTH VS TRUTH",
+  "accent": "sky",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "MYTH VS TRUTH",
+      "headline": [[["2 website", "white"]], [["myths", "coral"]], [["costing you work", "white"]]],
+      "visual": "alert",
+      "lines": ["Two website myths that are quietly costing you customers."]
+    },
+    {
+      "type": "compare",
+      "a": {"label": "MYTH 1", "text": "It just needs to look good."},
+      "b": {"label": "TRUTH", "text": "It needs to tell people what to do next, like call or book."},
+      "lines": [
+        {"show": "Myth one. My website just needs to look good.", "tone": "coral"},
+        {"show": "Truth? It needs to tell people what to do next, like call you, or book.", "tone": "mint"}
+      ]
+    },
+    {
+      "type": "compare",
+      "a": {"label": "MYTH 2", "text": "Once it's live, I'm done."},
+      "b": {"label": "TRUTH", "text": "Old hours and dead links make people think you've closed."},
+      "lines": [
+        {"show": "Myth two. Once it's live, I'm done.", "tone": "coral"},
+        {"show": "Truth? Old hours and broken links make people think you've closed. Check it every few months.", "tone": "mint"}
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "followAt": 0,
+      "lines": [
+        {"show": "Follow NM Creatives for more website tips.", "say": "Follow N M Creatives for more website tips."}
+      ]
+    }
+  ]
+}

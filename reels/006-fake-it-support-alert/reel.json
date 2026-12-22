@@ -1,0 +1,101 @@
+{
+  "id": "006-fake-it-support-alert",
+  "title": "Scam alert: fake IT support calls on Microsoft Teams",
+  "kind": "tech",
+  "series": "TECH UPDATE",
+  "accent": "coral",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "SCAM ALERT",
+      "live": true,
+      "headline": [
+        [
+          [
+            "Fake IT support",
+            "coral"
+          ]
+        ],
+        [
+          [
+            "is targeting",
+            "white"
+          ]
+        ],
+        [
+          [
+            "Aussie businesses",
+            "white"
+          ]
+        ]
+      ],
+      "visual": "call",
+      "lines": [
+        "IT support calls and asks you to install something? Hang up."
+      ]
+    },
+    {
+      "type": "news",
+      "source": "ASD's ACSC",
+      "date": "DEC 2026",
+      "headline": "Critical alert: scammers posing as IT support on Microsoft Teams",
+      "facts": [
+        {
+          "text": "They talk staff into installing remote access tools",
+          "at": 1
+        },
+        {
+          "text": "Some went from first contact to data theft in under 10 minutes",
+          "at": 2
+        }
+      ],
+      "foot": "Source: ASD's ACSC, cyber.gov.au",
+      "lines": [
+        "Australia's cyber agency has issued a critical alert.",
+        "Scammers pose as IT support on Microsoft Teams, and get staff to install remote access tools.",
+        "Some went from first contact to stolen data in under ten minutes."
+      ]
+    },
+    {
+      "type": "checklist",
+      "label": "WHAT TO DO",
+      "tone": "mint",
+      "items": [
+        "No installs from surprise calls",
+        "Call IT back on a known number",
+        "Limit who can install remote tools"
+      ],
+      "lines": [
+        {
+          "show": "Rule one. No installing software from a surprise call.",
+          "tone": "mint"
+        },
+        {
+          "show": "Call your IT person back on a number you already have.",
+          "tone": "mint"
+        },
+        {
+          "show": "And limit who can install remote access tools.",
+          "tone": "mint"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Hotline: 1300 292 371",
+      "url": "cyber.gov.au/report",
+      "tagline": "ASD's Australian Cyber Security Hotline",
+      "followAt": 1,
+      "lines": [
+        {
+          "show": "Been hit? Call ASD on 1300 CYBER1.",
+          "say": "Been hit? Call the A S D hotline, on thirteen hundred, cyber one."
+        },
+        {
+          "show": "Follow NM Creatives for weekly tech updates.",
+          "say": "Follow N M Creatives for weekly tech updates."
+        }
+      ]
+    }
+  ]
+}

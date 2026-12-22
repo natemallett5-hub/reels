@@ -1,0 +1,4 @@
+node_modules/
+.models/
+reels/*/build/
+__pycache__/

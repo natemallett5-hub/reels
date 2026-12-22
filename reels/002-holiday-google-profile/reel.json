@@ -1,0 +1,37 @@
+{
+  "id": "002-holiday-google-profile",
+  "title": "Update your Google Business Profile before the Christmas break",
+  "kind": "tip",
+  "series": "LOCAL TIPS",
+  "accent": "mint",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "BEFORE THE BREAK",
+      "headline": [[["Closing for", "white"]], [["Christmas?", "mint"]]],
+      "sub": "Update your Google Business Profile first.",
+      "visual": "closed",
+      "lines": ["Closing over Christmas? Update your Google Business Profile before you go."]
+    },
+    {
+      "type": "checklist",
+      "label": "4 QUICK FIXES",
+      "items": ["Set your holiday hours", "Add a few fresh photos", "Reply to every review", "Check your phone and link"],
+      "lines": [
+        "Set your holiday hours, so nobody turns up to a locked door.",
+        "Add a few fresh photos of your work.",
+        "Reply to every review, even the short ones.",
+        "And check your phone number and website link still work."
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "followAt": 1,
+      "lines": [
+        "Five minutes now can save you a lot of missed calls.",
+        {"show": "Follow NM Creatives for more tips like this.", "say": "Follow N M Creatives for more tips like this."}
+      ]
+    }
+  ]
+}

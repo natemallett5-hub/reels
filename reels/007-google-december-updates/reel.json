@@ -1,0 +1,45 @@
+{
+  "id": "007-google-december-updates",
+  "title": "Google's December updates: what it means for your website",
+  "kind": "tech",
+  "series": "TECH UPDATE",
+  "accent": "sky",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "TECH UPDATE", "live": true,
+      "headline": [[["Google just", "white"]], [["changed", "sky"]], [["search results", "white"]]],
+      "visual": "search",
+      "lines": ["Google just finished two big search updates. Here's what it means for your website."]
+    },
+    {
+      "type": "news",
+      "source": "Google Search", "date": "DEC 2026",
+      "headline": "Two ranking updates finished rolling out this month",
+      "facts": [{"text": "Core update: 2 to 18 December", "at": 0}, {"text": "Spam update: 8 to 9 December", "at": 1}],
+      "foot": "Source: Google Search Status Dashboard",
+      "lines": [
+        "The December core update rolled out from the second to the eighteenth.",
+        "A spam update also ran on the eighth and ninth."
+      ]
+    },
+    {
+      "type": "checklist",
+      "label": "WHAT TO DO", "tone": "mint",
+      "items": ["Don't panic or rush changes", "Compare before and after", "Keep pages genuinely helpful"],
+      "lines": [
+        {"show": "If your traffic moved, don't panic, and don't rush big changes.", "tone": "mint"},
+        {"show": "Compare the weeks before and after in Search Console.", "tone": "mint"},
+        {"show": "Then keep doing what Google asks for. Clear, helpful pages, written for real customers.", "tone": "mint"}
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "followAt": 0,
+      "lines": [
+        {"show": "Follow NM Creatives for weekly tech updates.", "say": "Follow N M Creatives for weekly tech updates."}
+      ]
+    }
+  ]
+}

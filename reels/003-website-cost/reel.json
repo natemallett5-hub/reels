@@ -1,0 +1,39 @@
+{
+  "id": "003-website-cost",
+  "title": "How much does a website cost?",
+  "kind": "tip",
+  "series": "CLIENT QUESTIONS",
+  "accent": "sky",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "YOU ASKED",
+      "headline": [[["How much is", "white"]], [["a website?", "sky"]]],
+      "sub": "Our real prices, no fine print.",
+      "visual": "price",
+      "lines": ["How much should a website cost? Here are our real prices."]
+    },
+    {
+      "type": "rows",
+      "label": "NM CREATIVES PRICES",
+      "rows": [
+        {"label": "Simple site", "detail": "Up to 10 pages, about 3 days", "value": "$500"},
+        {"label": "Custom site", "detail": "Unlimited pages, within 7 days", "value": "$2,500"},
+        {"label": "Complex build", "detail": "First version in 1 to 2 weeks", "value": "$5k to $10k"}
+      ],
+      "lines": [
+        {"show": "A simple site, up to ten pages, is $500, and takes about three days.", "say": "A simple site, up to ten pages, is five hundred dollars, and takes about three days."},
+        {"show": "A custom site is $2,500, done within seven days.", "say": "A custom site is two and a half thousand, done within seven days."},
+        {"show": "Complex builds with custom features run $5,000 to $10,000.", "say": "Complex builds with custom features run five to ten thousand."},
+        "And on every one, we write the words for you."
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "lines": [
+        {"show": "Not sure which you need? Book a free call at nmcreatives.com.", "say": "Not sure which you need? Book a free call at N M Creatives dot com."}
+      ]
+    }
+  ]
+}
