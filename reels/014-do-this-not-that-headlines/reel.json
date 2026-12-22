@@ -1,0 +1,90 @@
+{
+  "id": "014-do-this-not-that-headlines",
+  "title": "Do this, not that: your website's first words",
+  "kind": "tip",
+  "series": "DO THIS, NOT THAT",
+  "accent": "sky",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "DO THIS, NOT THAT",
+      "headline": [
+        [
+          [
+            "Stop opening",
+            "white"
+          ]
+        ],
+        [
+          [
+            "your website",
+            "white"
+          ]
+        ],
+        [
+          [
+            "like this",
+            "coral"
+          ]
+        ]
+      ],
+      "visual": "alert",
+      "lines": [
+        "Stop opening your website like this."
+      ]
+    },
+    {
+      "type": "compare",
+      "a": {
+        "label": "DON'T",
+        "text": "\"Welcome to our website\""
+      },
+      "b": {
+        "label": "DO",
+        "text": "Say what you do and where: \"Plumber in Penrith. Call for a same-day quote.\""
+      },
+      "lines": [
+        {
+          "show": "Don't open with, welcome to our website.",
+          "tone": "coral"
+        },
+        {
+          "show": "Do say what you do and where. Like, plumber in Penrith, call for a same day quote.",
+          "tone": "mint"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "a": {
+        "label": "DON'T",
+        "text": "\"We offer quality service\""
+      },
+      "b": {
+        "label": "DO",
+        "text": "Make a promise people can check: \"Fixed quote before we start.\""
+      },
+      "lines": [
+        {
+          "show": "Don't say, we offer quality service.",
+          "tone": "coral"
+        },
+        {
+          "show": "Do make a promise people can check. Like, fixed quote before we start.",
+          "tone": "mint"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "followAt": 0,
+      "lines": [
+        {
+          "show": "Follow NM Creatives for more website tips.",
+          "say": "Follow N M Creatives for more website tips."
+        }
+      ]
+    }
+  ]
+}

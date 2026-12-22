@@ -1,0 +1,66 @@
+{
+  "id": "011-google-profile-5-things",
+  "title": "5 things to fill in on your Google Business Profile",
+  "kind": "tip",
+  "series": "LOCAL TIPS",
+  "accent": "mint",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "LOCAL TIP",
+      "headline": [
+        [
+          [
+            "5 things to fill in",
+            "mint"
+          ]
+        ],
+        [
+          [
+            "on your Google",
+            "white"
+          ]
+        ],
+        [
+          [
+            "Business Profile",
+            "white"
+          ]
+        ]
+      ],
+      "visual": "search",
+      "lines": [
+        "Your Google Business Profile is often the first thing customers see. Fill in these five things."
+      ]
+    },
+    {
+      "type": "checklist",
+      "label": "THE CHECKLIST",
+      "items": [
+        "The right main category",
+        "Your services, listed",
+        "Your real opening hours",
+        "A short, clear description",
+        "Photos of your actual work"
+      ],
+      "lines": [
+        "Pick the right main category, so Google shows you for the right searches.",
+        "List your services, one by one.",
+        "Set your real opening hours, and keep them current.",
+        "Write a short description that says what you do, and where.",
+        "And add photos of your actual work, not stock images."
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "followAt": 0,
+      "lines": [
+        {
+          "show": "Follow NM Creatives for more local tips.",
+          "say": "Follow N M Creatives for more local tips."
+        }
+      ]
+    }
+  ]
+}

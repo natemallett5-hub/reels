@@ -27,6 +27,14 @@ reels/001-homepage-checklist/
 | 006 | Scam alert: fake IT support calls on Teams | Tech update | 33.9s |
 | 007 | Google's December updates, what it means for you | Tech update | 26.0s |
 | 008 | 4 cyber checks before you close for Christmas | Tech update | 23.0s |
+| 009 | 3 mistakes killing your website traffic | Website tip (3 mistakes) | 30.5s |
+| 010 | What you get in a $500 website | Client question | 25.8s |
+| 011 | 5 things to fill in on your Google Business Profile | Local tip | 24.5s |
+| 012 | What's in a brand pack? | Client question | 23.8s |
+| 013 | Rewrite your About page in 3 steps | Copy tip | 19.4s |
+| 014 | Do this, not that: your website's first words | Do this, not that | 19.0s |
+| 015 | What is SEO? | Jargon buster | 23.1s |
+| 016 | Google now shows your AI search clicks | Tech update | 25.7s |
 
 See [CONTENT_PLAN.md](CONTENT_PLAN.md) for what comes next.
 

@@ -1,0 +1,76 @@
+{
+  "id": "015-jargon-buster-seo",
+  "title": "Jargon buster: what is SEO?",
+  "kind": "tip",
+  "series": "JARGON BUSTER",
+  "accent": "sky",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "JARGON BUSTER",
+      "headline": [
+        [
+          [
+            "What is",
+            "white"
+          ]
+        ],
+        [
+          [
+            "SEO?",
+            "sky"
+          ]
+        ]
+      ],
+      "sub": "Explained in 20 seconds.",
+      "visual": "search",
+      "lines": [
+        {
+          "show": "What is SEO? Here it is in twenty seconds.",
+          "say": "What is S E O? Here it is in twenty seconds."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "source": "SEO",
+      "date": "IN PLAIN ENGLISH",
+      "headline": "SEO: making your site easy for Google to understand and show",
+      "facts": [
+        {
+          "text": "Clear titles and descriptions",
+          "at": 2
+        },
+        {
+          "text": "Words customers really search",
+          "at": 3
+        },
+        {
+          "text": "Fast and easy on a phone",
+          "at": 4
+        }
+      ],
+      "lines": [
+        {
+          "show": "SEO stands for search engine optimisation.",
+          "say": "S E O stands for search engine optimisation."
+        },
+        "It means making your website easy for Google to understand, so it shows you to the right people.",
+        "That's clear page titles and descriptions.",
+        "Using the words your customers actually search.",
+        "And a fast site that works on a phone."
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "followAt": 0,
+      "lines": [
+        {
+          "show": "Follow NM Creatives for more jargon, explained.",
+          "say": "Follow N M Creatives for more jargon, explained."
+        }
+      ]
+    }
+  ]
+}

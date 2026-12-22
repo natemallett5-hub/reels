@@ -1,0 +1,96 @@
+{
+  "id": "009-website-traffic-mistakes",
+  "title": "3 mistakes killing your website traffic",
+  "kind": "tip",
+  "series": "WEBSITE TIPS",
+  "accent": "sky",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "WEBSITE TIP",
+      "headline": [
+        [
+          [
+            "If your website",
+            "white"
+          ]
+        ],
+        [
+          [
+            "gets no traffic",
+            "coral"
+          ]
+        ]
+      ],
+      "sub": "It's probably one of these 3 things.",
+      "visual": "search",
+      "lines": [
+        "If your website gets no traffic, it's probably one of these three things."
+      ]
+    },
+    {
+      "type": "point",
+      "num": 1,
+      "label": "MISTAKE 1",
+      "title": "It's painfully slow",
+      "problem": "People leave before it even loads.",
+      "fix": "Compress your images and cut heavy plugins.",
+      "lines": [
+        {
+          "show": "One. It's painfully slow. People leave before it even loads.",
+          "tone": "coral"
+        },
+        {
+          "show": "The fix? Compress your images, and cut the heavy plugins.",
+          "tone": "mint"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "num": 2,
+      "label": "MISTAKE 2",
+      "title": "No SEO basics",
+      "problem": "Google can't tell what you do, or where.",
+      "fix": "Give every page a clear title and description.",
+      "lines": [
+        {
+          "show": "Two. No SEO basics. Google can't tell what you do, or where.",
+          "tone": "coral"
+        },
+        {
+          "show": "The fix? Give every page a clear title and description.",
+          "tone": "mint"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "num": 3,
+      "label": "MISTAKE 3",
+      "title": "It breaks on a phone",
+      "problem": "Tiny text and buttons that are hard to tap.",
+      "fix": "Make it responsive and test it on your own phone.",
+      "lines": [
+        {
+          "show": "Three. It breaks on a phone. Tiny text, and buttons you can't tap.",
+          "tone": "coral"
+        },
+        {
+          "show": "The fix? Make it responsive, and test it on your own phone.",
+          "tone": "mint"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "lines": [
+        {
+          "show": "Want a site that gets found? Book a free call at nmcreatives.com.",
+          "say": "Want a site that gets found? Book a free call at N M Creatives dot com."
+        }
+      ]
+    }
+  ]
+}

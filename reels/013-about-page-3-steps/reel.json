@@ -1,0 +1,61 @@
+{
+  "id": "013-about-page-3-steps",
+  "title": "Rewrite your About page in 3 steps",
+  "kind": "tip",
+  "series": "COPY TIPS",
+  "accent": "sky",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "COPY TIP",
+      "headline": [
+        [
+          [
+            "Rewrite your",
+            "white"
+          ]
+        ],
+        [
+          [
+            "About page",
+            "sky"
+          ]
+        ],
+        [
+          [
+            "in 3 steps",
+            "white"
+          ]
+        ]
+      ],
+      "sub": "Make it about your customer, not just you.",
+      "lines": [
+        "Your About page should be about your customer, not just you. Here's how to fix it in three steps."
+      ]
+    },
+    {
+      "type": "checklist",
+      "label": "3 STEPS",
+      "items": [
+        "Start with who you help",
+        "Say why you started",
+        "End with one next step"
+      ],
+      "lines": [
+        "Step one. Start with who you help, and the problem you solve.",
+        "Step two. Say why you started, in a sentence or two.",
+        "Step three. End with one clear next step, like book a call."
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "lines": [
+        {
+          "show": "Want us to write it for you? Book a free call at nmcreatives.com.",
+          "say": "Want us to write it for you? Book a free call at N M Creatives dot com."
+        }
+      ]
+    }
+  ]
+}

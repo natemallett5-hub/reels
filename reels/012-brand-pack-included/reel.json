@@ -1,0 +1,65 @@
+{
+  "id": "012-brand-pack-included",
+  "title": "What's in a brand pack?",
+  "kind": "tip",
+  "series": "BRANDING TIPS",
+  "accent": "sky",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "YOU ASKED",
+      "headline": [
+        [
+          [
+            "What's in a",
+            "white"
+          ]
+        ],
+        [
+          [
+            "brand pack?",
+            "sky"
+          ]
+        ]
+      ],
+      "sub": "Everything you get, and what it's for.",
+      "visual": "shield",
+      "lines": [
+        "What's actually in a brand pack? Here's what you get from us."
+      ]
+    },
+    {
+      "type": "checklist",
+      "label": "THE BRAND PACK",
+      "items": [
+        "Your logo",
+        "A colour palette",
+        "A type system",
+        "Brand guidelines",
+        "Up to 5 rounds of changes"
+      ],
+      "lines": [
+        "A logo, designed for your business.",
+        "A colour palette, so everything matches.",
+        "A type system, the fonts you use everywhere.",
+        "Brand guidelines, so anyone can use it the right way.",
+        "And up to five rounds of changes."
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "tagline": "Brand packs  \u00b7  Websites  \u00b7  Copy",
+      "lines": [
+        {
+          "show": "It's $3,899, done in two to four weeks.",
+          "say": "It's three thousand, eight hundred and ninety nine dollars, done in two to four weeks."
+        },
+        {
+          "show": "Book a free call at nmcreatives.com.",
+          "say": "Book a free call at N M Creatives dot com."
+        }
+      ]
+    }
+  ]
+}

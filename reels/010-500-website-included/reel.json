@@ -1,0 +1,67 @@
+{
+  "id": "010-500-website-included",
+  "title": "What you get in a $500 website",
+  "kind": "tip",
+  "series": "CLIENT QUESTIONS",
+  "accent": "sky",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "YOU ASKED",
+      "headline": [
+        [
+          [
+            "What do you get",
+            "white"
+          ]
+        ],
+        [
+          [
+            "for $500?",
+            "sky"
+          ]
+        ]
+      ],
+      "sub": "Our simple website, line by line.",
+      "visual": "price",
+      "lines": [
+        {
+          "show": "What do you actually get in a $500 website? Here's the full list.",
+          "say": "What do you actually get in a five hundred dollar website? Here's the full list."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "label": "THE $500 SITE",
+      "items": [
+        "Up to 10 pages",
+        "Built in about 3 days",
+        "We write the words",
+        "2 extra rounds of changes",
+        "Fixed price, agreed first"
+      ],
+      "lines": [
+        "Up to ten pages, not counting privacy and terms.",
+        "Built in about three days.",
+        "We write all the words for you, or use yours, same price.",
+        "Two extra rounds of changes, after your draft and feedback.",
+        "And a fixed price, agreed before we start."
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "lines": [
+        {
+          "show": "Need more pages? A custom site is $2,500.",
+          "say": "Need more pages? A custom site is two and a half thousand."
+        },
+        {
+          "show": "Book a free call at nmcreatives.com.",
+          "say": "Book a free call at N M Creatives dot com."
+        }
+      ]
+    }
+  ]
+}

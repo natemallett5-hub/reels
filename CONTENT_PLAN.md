@@ -18,6 +18,7 @@ Goal: as many useful reels as possible for NM Creatives. Two streams:
 - Time-sensitive ones first: 008 and 002 before Christmas Eve, 006 and 007 this week while the news is current.
 
 Suggested order for the first batch: 006, 002, 008, 007, 001, 003, 005, 004.
+Then the second batch: 016, 009, 011, 010, 014, 012, 015, 013.
 
 ## Formats
 
@@ -39,10 +40,10 @@ Status: done = in `reels/`, next = good to make soon.
 - [done] 001 5 things your homepage needs
 - [done] 003 How much does a website cost?
 - [done] 004 2 website myths
-- [next] 3 mistakes killing your website traffic (new hook-first version of the first reel)
-- [next] What's actually included in a $500 website (10 pages, 3 days, copy written for you)
+- [done] 009 3 mistakes killing your website traffic (hook-first version of the first reel)
+- [done] 010 What you get in a $500 website
 - Your contact page is losing enquiries: 3 fixes
-- Do this, not that: "Welcome to our website" vs a headline that says what you do
+- [done] 014 Do this, not that: "Welcome to our website" vs a headline that says what you do
 - How to check your site on a phone in 30 seconds
 - What happens in a free call with us (no pressure, fixed quote after)
 - 4 pages every trade business website needs
@@ -52,21 +53,21 @@ Status: done = in `reels/`, next = good to make soon.
 
 ### Google and local search
 - [done] 002 Update your Google Business Profile before Christmas
-- [next] 5 things to fill in on your Google Business Profile
+- [done] 011 5 things to fill in on your Google Business Profile
 - How to ask for Google reviews without feeling awkward
 - How to reply to a bad review
-- Jargon buster: what is SEO, in 20 seconds
+- [done] 015 Jargon buster: what is SEO
 - Why your business doesn't show up on Google Maps (common causes)
 
 ### Branding
 - [done] 005 3 signs your brand is costing you customers
-- [next] What's in a brand pack (logo, palette, type, guidelines)
+- [done] 012 What's in a brand pack
 - Do this, not that: 6 fonts vs 2 fonts
 - Your logo should work in one colour: here's why
 - Myth vs truth: "A brand is just a logo"
 
 ### Copywriting
-- [next] Rewrite your "About us" in 3 steps
+- [done] 013 Rewrite your About page in 3 steps
 - Do this, not that: "We offer quality service" vs a specific promise
 - 3 words to cut from your website today
 - Write a headline people actually read: the what + where + why formula
@@ -87,6 +88,6 @@ One a week. Pick the item that most affects small businesses, check it at the of
 - [done] 006 Fake IT support calls on Microsoft Teams (ASD's ACSC critical alert, Dec 2026)
 - [done] 007 Google's December core and spam updates (Google Search Status Dashboard)
 - [done] 008 ASD's cyber checks before the Christmas break
-- [next] Search Console now shows AI search clicks (Google, Dec 2026). Check the Google Search Central post before scripting.
+- [done] 016 Search Console now shows AI search clicks (Google, 1 Dec 2026)
 - [next] Bing's AI preferences for websites (from Field Notes issue 001). Check Bing's own announcement for the deadline before scripting.
 - Where to watch each week: Google Search Status Dashboard, Google Search Central blog, cyber.gov.au alerts, Scamwatch, Meta and Instagram product news, Microsoft 365 updates.

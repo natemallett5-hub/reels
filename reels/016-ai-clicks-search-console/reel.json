@@ -1,0 +1,88 @@
+{
+  "id": "016-ai-clicks-search-console",
+  "title": "Google now shows your AI search clicks",
+  "kind": "tech",
+  "series": "TECH UPDATE",
+  "accent": "sky",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "TECH UPDATE",
+      "live": true,
+      "headline": [
+        [
+          [
+            "Google now shows",
+            "white"
+          ]
+        ],
+        [
+          [
+            "your AI clicks",
+            "sky"
+          ]
+        ]
+      ],
+      "visual": "search",
+      "lines": [
+        "Google now shows how many people click your site from its AI answers."
+      ]
+    },
+    {
+      "type": "news",
+      "source": "Google",
+      "date": "1 DEC 2026",
+      "headline": "Search Console now shows clicks from AI Overviews and AI Mode",
+      "facts": [
+        {
+          "text": "Clicks and click-through rate from AI answers",
+          "at": 0
+        },
+        {
+          "text": "Searches grouped into topics, rolling out now",
+          "at": 1
+        }
+      ],
+      "foot": "Source: Google, 1 Dec 2026",
+      "lines": [
+        "Since the first of December, Search Console shows clicks and click-through rate from AI Overviews and AI Mode.",
+        "Google is also rolling out query groups, which bundle your searches into topics."
+      ]
+    },
+    {
+      "type": "checklist",
+      "label": "WHAT TO DO",
+      "tone": "mint",
+      "items": [
+        "Open Search Console",
+        "Check your AI search clicks",
+        "Write more on topics that work"
+      ],
+      "lines": [
+        {
+          "show": "Open Search Console.",
+          "tone": "mint"
+        },
+        {
+          "show": "Check how many clicks you get from AI answers.",
+          "tone": "mint"
+        },
+        {
+          "show": "Then write more about the topics that bring people in.",
+          "tone": "mint"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Book a free call",
+      "followAt": 0,
+      "lines": [
+        {
+          "show": "Follow NM Creatives for weekly tech updates.",
+          "say": "Follow N M Creatives for weekly tech updates."
+        }
+      ]
+    }
+  ]
+}
